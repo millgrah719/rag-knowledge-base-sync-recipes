@@ -1,25 +1,19 @@
 {
   "last_run": {
-    "at": "2026-12-29T21:15:51Z",
-    "changed_urls": [
-      "https://github.com/open-tomato/rafa/issues/1463"
-    ],
+    "at": "2026-12-30T20:47:54Z",
+    "changed_urls": [],
     "deferred_candidates": 0,
     "failed_queries": [],
     "incomplete_queries": [],
     "ledger_at_capacity": false,
     "new_urls": [
-      "https://github.com/MrMinton/PaperTrail/issues/1",
-      "https://github.com/Ridhesh927/Ai_Mentor/issues/786",
-      "https://github.com/midhatn/harmony-android/issues/241",
-      "https://github.com/embabel/embabel-agent/issues/2420",
-      "https://github.com/Solarity-AI/mimir-offline-ai-android/issues/491"
+      "https://github.com/BMWfan/paperless-ai-learning/issues/106"
     ]
   },
   "records": {
     "https://github.com/AminAzGol/magiccottage/issues/19": {
       "first_seen_at": "2026-12-22T20:27:32Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -73,6 +67,20 @@
       "review_note": "",
       "review_status": "needs_review",
       "source_updated_at": "2026-12-23T18:20:28Z",
+      "topic": "rag"
+    },
+    "https://github.com/BMWfan/paperless-ai-learning/issues/106": {
+      "first_seen_at": "2026-12-30T20:47:54Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
+      "query_ids": [
+        "rag_reembedding"
+      ],
+      "reason_codes": [
+        "RECORDED_SOURCE_FAILURE"
+      ],
+      "review_note": "",
+      "review_status": "needs_review",
+      "source_updated_at": "2026-12-30T18:52:24Z",
       "topic": "rag"
     },
     "https://github.com/Bhanubathini2002/arxiv-radar/issues/78": {
@@ -336,7 +344,7 @@
     },
     "https://github.com/Jevelopers-neatHack-2026/getticketstub.com/issues/192": {
       "first_seen_at": "2026-12-25T19:55:37Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -408,7 +416,7 @@
     },
     "https://github.com/LuisGonzaga/DocumentRAG/issues/3": {
       "first_seen_at": "2026-12-22T20:27:32Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -538,7 +546,7 @@
     },
     "https://github.com/MrMinton/PaperTrail/issues/1": {
       "first_seen_at": "2026-12-29T21:15:51Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -799,7 +807,7 @@
     },
     "https://github.com/Ridhesh927/Ai_Mentor/issues/780": {
       "first_seen_at": "2026-12-28T23:50:57Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_reembedding"
       ],
@@ -815,7 +823,7 @@
     },
     "https://github.com/Ridhesh927/Ai_Mentor/issues/786": {
       "first_seen_at": "2026-12-29T21:15:51Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -932,7 +940,7 @@
     },
     "https://github.com/TiendaNube/nube-sdk/issues/722": {
       "first_seen_at": "2026-11-27T22:44:57Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -1033,7 +1041,7 @@
     },
     "https://github.com/aemloviji/DotNet.RAG/issues/15": {
       "first_seen_at": "2026-12-18T18:58:49Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -1155,7 +1163,7 @@
     },
     "https://github.com/apify/actor-rag-web-browser/issues/202": {
       "first_seen_at": "2026-12-15T11:31:04Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_crawler_text"
       ],
@@ -1199,7 +1207,7 @@
     },
     "https://github.com/apify/crawlee/issues/4654": {
       "first_seen_at": "2026-12-23T19:59:30Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_crawler_text"
       ],
@@ -1273,7 +1281,7 @@
     },
     "https://github.com/attaloslife/custodarium/issues/8": {
       "first_seen_at": "2026-12-21T22:06:49Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -1391,7 +1399,7 @@
     },
     "https://github.com/codustry/khaopad/issues/160": {
       "first_seen_at": "2026-12-24T20:00:10Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -1433,7 +1441,7 @@
     },
     "https://github.com/crewAIInc/crewAI/issues/10811": {
       "first_seen_at": "2026-12-17T19:04:53Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -1520,7 +1528,7 @@
     },
     "https://github.com/davidnoehmke/Shop-V5.1/issues/347": {
       "first_seen_at": "2026-12-20T18:31:56Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "commerce_variants"
       ],
@@ -1548,7 +1556,7 @@
     },
     "https://github.com/dghilardi/lekton/issues/228": {
       "first_seen_at": "2026-12-27T18:54:40Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks",
         "rag_reembedding"
@@ -1605,7 +1613,7 @@
     },
     "https://github.com/ehtishammubarik/websieve/issues/21": {
       "first_seen_at": "2026-12-28T23:50:57Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -1649,7 +1657,7 @@
     },
     "https://github.com/embabel/embabel-agent/issues/2420": {
       "first_seen_at": "2026-12-29T21:15:51Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_reembedding"
       ],
@@ -1677,7 +1685,7 @@
     },
     "https://github.com/enescingoz/awesome-n8n-templates/issues/508": {
       "first_seen_at": "2026-12-28T23:50:57Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],
@@ -1747,7 +1755,7 @@
     },
     "https://github.com/goodfetch/goodfetch/issues/587": {
       "first_seen_at": "2026-11-27T03:17:48Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],
@@ -1820,7 +1828,7 @@
     },
     "https://github.com/habererdj-collab/tel-aviv-table/issues/2": {
       "first_seen_at": "2026-12-13T05:39:22Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],
@@ -1923,7 +1931,7 @@
     },
     "https://github.com/jbrecht/symvene/issues/36": {
       "first_seen_at": "2026-12-02T12:30:43Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -1994,7 +2002,7 @@
     },
     "https://github.com/kresnapandu/rag-multimodal/issues/4": {
       "first_seen_at": "2026-12-26T18:55:35Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2008,7 +2016,7 @@
     },
     "https://github.com/lbedner/aegis-stack/issues/1310": {
       "first_seen_at": "2026-12-25T19:55:37Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2194,7 +2202,7 @@
     },
     "https://github.com/midhatn/harmony-android/issues/241": {
       "first_seen_at": "2026-12-29T21:15:51Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2252,7 +2260,7 @@
     },
     "https://github.com/mirabase/mirabase/issues/601": {
       "first_seen_at": "2026-12-27T18:54:40Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],
@@ -2380,7 +2388,7 @@
     },
     "https://github.com/open-tomato/rafa/issues/1463": {
       "first_seen_at": "2026-11-29T21:47:41Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_reembedding"
       ],
@@ -2453,7 +2461,7 @@
     },
     "https://github.com/poilk76/SmartOwl/issues/4": {
       "first_seen_at": "2026-12-16T06:59:49Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2513,7 +2521,7 @@
     },
     "https://github.com/raymanguino/six7swe/issues/467": {
       "first_seen_at": "2026-12-22T20:27:32Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2630,7 +2638,7 @@
     },
     "https://github.com/skyphusion-labs/common-thread/issues/492": {
       "first_seen_at": "2026-12-14T05:08:27Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],
@@ -2719,7 +2727,7 @@
     },
     "https://github.com/stenart/RAG/issues/17": {
       "first_seen_at": "2026-12-18T18:58:49Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_chunks"
       ],
@@ -2733,7 +2741,7 @@
     },
     "https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/issues/4": {
       "first_seen_at": "2026-12-06T21:55:35Z",
-      "last_seen_at": "2026-12-29T21:15:51Z",
+      "last_seen_at": "2026-12-30T20:47:54Z",
       "query_ids": [
         "rag_duplicates"
       ],

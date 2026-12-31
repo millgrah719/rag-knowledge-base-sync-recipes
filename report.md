@@ -2,8 +2,8 @@
 
 Technical problem-fit candidates only. No buyer, budget, Apify plan, permission to contact or revenue is inferred.
 
-New candidates: 1; source updates: 0.
-Last collection: 2026-12-30T20:47:54Z.
+New candidates: 3; source updates: 3.
+Last collection: 2026-12-31T20:56:45Z.
 Failed queries: none.
 Incomplete query results: none.
 Deferred candidates: 0; ledger at capacity: false.
@@ -13,7 +13,12 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 
 | Issue | Fit reasons | Review | Change | Last seen |
 |---|---|---|---|---|
-| https://github.com/BMWfan/paperless-ai-learning/issues/106 | RECORDED_SOURCE_FAILURE | needs_review | new | 2026-12-30T20:47:54Z |
+| https://github.com/567-labs/instructor/issues/3347 | DUPLICATE_SOURCE_RECORDS | needs_review | new | 2026-12-31T20:56:45Z |
+| https://github.com/aibarista/claude-agent-recipes/issues/162 | DUPLICATE_SOURCE_RECORDS | needs_review | new | 2026-12-31T20:56:45Z |
+| https://github.com/jenkinsci/resources-ai-chatbot-plugin/issues/759 | DUPLICATE_SOURCE_RECORDS, RECORDED_SOURCE_FAILURE | needs_review | new | 2026-12-31T20:56:45Z |
+| https://github.com/lbedner/aegis-stack/issues/1310 | DUPLICATE_SOURCE_RECORDS | needs_review | source updated | 2026-12-31T20:56:45Z |
+| https://github.com/embabel/embabel-agent/issues/2420 | FULL_SNAPSHOT_REEMBEDDING | needs_review | source updated | 2026-12-31T20:56:45Z |
+| https://github.com/BMWfan/paperless-ai-learning/issues/106 | RECORDED_SOURCE_FAILURE | needs_review | source updated | 2026-12-31T20:56:45Z |
 | https://github.com/aszecsei/writr/issues/79 | DUPLICATE_SOURCE_RECORDS, FULL_SNAPSHOT_REEMBEDDING, MISSING_CRAWLER_TEXT | needs_review | seen before | 2026-11-28T21:46:15Z |
 | https://github.com/elouardyabderrahim/mahara/issues/5 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-11-28T21:46:15Z |
 | https://github.com/facebookresearch/faiss/issues/5968 | DUPLICATE_SOURCE_RECORDS | needs_review | seen before | 2026-12-06T21:55:35Z |
@@ -28,7 +33,7 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 | https://github.com/MarcelRoozekrans/Rag.NET/issues/1108 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-11-29T21:47:41Z |
 | https://github.com/Zalayetha/SisaKu/issues/114 | DUPLICATE_SOURCE_RECORDS, MISSING_CRAWLER_TEXT | needs_review | seen before | 2026-11-29T21:47:41Z |
 | https://github.com/mastra-ai/mastra/issues/31861 | DUPLICATE_SOURCE_RECORDS, MISSING_CRAWLER_TEXT | needs_review | seen before | 2026-11-29T21:47:41Z |
-| https://github.com/open-tomato/rafa/issues/1463 | FULL_SNAPSHOT_REEMBEDDING, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-30T20:47:54Z |
+| https://github.com/open-tomato/rafa/issues/1463 | FULL_SNAPSHOT_REEMBEDDING, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-31T20:56:45Z |
 | https://github.com/ArcadeData/arcadedb/issues/14153 | FULL_SNAPSHOT_REEMBEDDING, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-01T04:46:07Z |
 | https://github.com/Bhanubathini2002/arxiv-radar/issues/78 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-03T16:39:54Z |
 | https://github.com/Goldziher/basemind/issues/227 | RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-02T12:30:43Z |
@@ -40,7 +45,7 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 | https://github.com/Srikarmk/Silent-RAG-Failures/issues/107 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-02T12:30:43Z |
 | https://github.com/Vexonova-ai/DataOps/issues/5 | DUPLICATE_SOURCE_RECORDS, RECORDED_SOURCE_FAILURE, SOURCE_PROVENANCE_NEEDED | needs_review | seen before | 2026-12-03T16:39:54Z |
 | https://github.com/armanhm/Lingaru/issues/88 | DUPLICATE_SOURCE_RECORDS | needs_review | seen before | 2026-12-09T00:49:07Z |
-| https://github.com/jbrecht/symvene/issues/36 | DUPLICATE_SOURCE_RECORDS, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-30T20:47:54Z |
+| https://github.com/jbrecht/symvene/issues/36 | DUPLICATE_SOURCE_RECORDS, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-31T20:56:45Z |
 | https://github.com/liftofsolutions/LiftOfMain/issues/21 | DUPLICATE_SOURCE_RECORDS | needs_review | seen before | 2026-12-09T00:49:07Z |
 | https://github.com/nikhi20-900/SchemeSaathi/issues/22 | DUPLICATE_SOURCE_RECORDS | needs_review | seen before | 2026-12-05T21:55:45Z |
 | https://github.com/AryanSinghh07/CiteCraft/issues/31 | DUPLICATE_SOURCE_RECORDS | needs_review | seen before | 2026-12-12T07:06:34Z |
@@ -58,13 +63,8 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 | https://github.com/lyonzin/knowledge-rag/issues/330 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-08T03:35:30Z |
 | https://github.com/sriharshaguthikonda/easy-local-rag/issues/23 | DUPLICATE_SOURCE_RECORDS, MISSING_CRAWLER_TEXT | needs_review | seen before | 2026-12-13T05:39:22Z |
 | https://github.com/NousResearch/hermes-agent/issues/145932 | DUPLICATE_SOURCE_RECORDS, FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-08T03:35:30Z |
-| https://github.com/embabel/embabel-agent/issues/2091 | DUPLICATE_SOURCE_RECORDS, FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-08T03:35:30Z |
-| https://github.com/mochkai/mochkai-chat-agent/issues/3 | DUPLICATE_SOURCE_RECORDS, MISSING_CRAWLER_TEXT | needs_review | seen before | 2026-12-13T05:39:22Z |
-| https://github.com/stqnbapxao-source/structmint-b2b-automation-kit/issues/4 | DUPLICATE_SOURCE_RECORDS, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-30T20:47:54Z |
-| https://github.com/vllm-project/semantic-router/issues/8162 | FULL_SNAPSHOT_REEMBEDDING | needs_review | seen before | 2026-12-11T07:10:24Z |
-| https://github.com/SergeyIvanov87/Code-Metric-Visualizer-Platform/issues/163 | FULL_SNAPSHOT_REEMBEDDING, RECORDED_SOURCE_FAILURE | needs_review | seen before | 2026-12-10T05:05:18Z |
 
-138 active candidates; at most 50 shown. Dismissed/resolved records remain in queue.json.
+141 active candidates; at most 50 shown. Dismissed/resolved records remain in queue.json.
 
 ## Separate commerce data problems
 
@@ -73,7 +73,7 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 | https://github.com/Fencing-Club/ecommerce/issues/294 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-02T12:30:43Z |
 | https://github.com/NovapharmHealthacre/novapharm-website/issues/929 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-18T18:58:49Z |
 | https://github.com/SallaApp/theme-raed-react/issues/143 | PRODUCT_PRICE_DATA_MISMATCH | needs_review | seen before | 2026-12-16T22:13:57Z |
-| https://github.com/TiendaNube/nube-sdk/issues/722 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-30T20:47:54Z |
+| https://github.com/TiendaNube/nube-sdk/issues/722 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-31T20:56:45Z |
 | https://github.com/commonbq/common-scrapy/issues/491 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-10T05:05:18Z |
 | https://github.com/hasnaintypes/betterbasket-web/issues/77 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-04T22:01:59Z |
 | https://github.com/mattborowczyk/mattborowczyk-portfolio/issues/65 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-03T16:39:54Z |
@@ -103,10 +103,10 @@ No stored records or review decisions are evicted. The bounded sample is not exh
 | https://github.com/Project-Mall-E/scripts/issues/44 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-20T18:31:56Z |
 | https://github.com/davidnoehmke/Shop-V5.1/issues/347 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-30T20:47:54Z |
 | https://github.com/j-suhas/tantu-kala-ecommerce/issues/69 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-26T18:55:35Z |
-| https://github.com/attaloslife/custodarium/issues/8 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-30T20:47:54Z |
-| https://github.com/AminAzGol/magiccottage/issues/19 | PRODUCT_PRICE_DATA_MISMATCH | needs_review | seen before | 2026-12-30T20:47:54Z |
-| https://github.com/codustry/khaopad/issues/160 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-30T20:47:54Z |
-| https://github.com/Jevelopers-neatHack-2026/getticketstub.com/issues/192 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-30T20:47:54Z |
+| https://github.com/attaloslife/custodarium/issues/8 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-31T20:56:45Z |
+| https://github.com/AminAzGol/magiccottage/issues/19 | PRODUCT_PRICE_DATA_MISMATCH | needs_review | seen before | 2026-12-31T20:56:45Z |
+| https://github.com/codustry/khaopad/issues/160 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-31T20:56:45Z |
+| https://github.com/Jevelopers-neatHack-2026/getticketstub.com/issues/192 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-31T20:56:45Z |
 | https://github.com/endora-commerce/endora-commerce/issues/439 | PRODUCT_PRICE_DATA_MISMATCH | needs_review | seen before | 2026-12-27T18:54:40Z |
 | https://github.com/Project-Mall-E/scripts/issues/142 | PRODUCT_VARIANT_NORMALIZATION | needs_review | seen before | 2026-12-27T18:54:40Z |
 
